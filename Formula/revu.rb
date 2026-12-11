@@ -1,7 +1,6 @@
 class Revu < Formula
-  desc "Review a branch, especially one an agent wrote, and tell the agent what confused you"
+  desc "Review a branch an agent wrote and tell the agent what confused you"
   homepage "https://github.com/masonkmeyer/revu"
-  version "0.1.0"
   license "MIT"
 
   on_macos do
