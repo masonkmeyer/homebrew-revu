@@ -5,12 +5,12 @@ class Revu < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/masonkmeyer/revu/releases/download/v0.1.0/revu-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "5408913581b249c3952d161d263c9d1e65a8ad076baadc32a17ff6de1dc6ea29"
+      url "https://github.com/masonkmeyer/revu/releases/download/v0.1.5/revu-0.1.5-aarch64-apple-darwin.tar.gz"
+      sha256 "e336d1d95cf3a20e3198ac8e97eb9dee5da34521ec0788cabb409c0db9f39ec3"
     end
     on_intel do
-      url "https://github.com/masonkmeyer/revu/releases/download/v0.1.0/revu-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "9bc2005d4964993fdc1b0ead1b368e6ae004cc5d26ba4db0fa1deb618187ca8d"
+      url "https://github.com/masonkmeyer/revu/releases/download/v0.1.5/revu-0.1.5-x86_64-apple-darwin.tar.gz"
+      sha256 "8d1119a0b1c851a9217661f5c7f77603c6691d97fad9288e531a865e5be722df"
     end
   end
 
