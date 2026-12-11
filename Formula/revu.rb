@@ -1,5 +1,3 @@
-# Template for the Homebrew tap formula. CI fills in the @PLACEHOLDERS@ on every
-# release and commits the result to the homebrew-revu tap as Formula/revu.rb.
 class Revu < Formula
   desc "Review a branch, especially one an agent wrote, and tell the agent what confused you"
   homepage "https://github.com/masonkmeyer/revu"
